@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CORS</title>
+  </head>
+  <body>
+    <h1>Miten CORS-ongelman voisi välttää</h1>
+    <h3>Mikä on CORS</h3>
+    <p>
+      CORS (Cross-Origin Resource Sharing) on HTTP-otsikoihin perustuva
+      mekanismi, joka määrittelee voiko verkkosivulta hakea tietoja toisesta
+      alkuperästä (verkkotunnus, protokolla tai portti).
+    </p>
+    <p>
+      CORS-ongelmia voi välttää lisäämällä palvelimen HTTP-vastausten
+      otsikkotietoihin Access-Control-Allow-Origin määrityksen, esimerkiksi
+      Access-Control-Allow-Origin: https://example.com, jolloin selain sallii
+      pääsyn example.com osoitteesta.
+    </p>
+    <p>
+      Lähde:
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS#the_http_response_headers"
+        >https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS#the_http_response_headers</a
+      >
+    </p>
+  </body>
+</html>
