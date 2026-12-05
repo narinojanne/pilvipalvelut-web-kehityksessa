@@ -9,4 +9,4 @@ Täältä löytyvät tehtäväpalautukset:
 - [Viikko 5](./vko5/index.html)
 - [Viikko 6](./vko6/index.html)
 - [CORS](cors.html)
-- Harjoitustyö(./harjoitustyo/index.html)
+- [Harjoitustyö](./harjoitustyo/index.html)
